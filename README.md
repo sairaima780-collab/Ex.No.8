@@ -224,27 +224,7 @@ This is a structured human assessment, not an objective pixel-similarity measure
 | Constraints | None | Few | Some | Clear inclusions and exclusions |
 | Expected control | Low | Moderate | High | Highest of the four stages |
 
-## Observation and Comparison Tables
 
-The following tables are ready to record the actual generated images. Scores and image-specific findings must be entered after running the prompts; they are not assumed or presented as completed tool results.
-
-### Reference Image 1 – Sunset Mountain Landscape
-
-| Prompt stage | Subject (1–5) | Color (1–5) | Composition (1–5) | Lighting (1–5) | Texture (1–5) | Background (1–5) | Style (1–5) | Constraints (1–5) | Total / 40 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Basic | — | — | — | — | — | — | — | — | — |
-| Refined | — | — | — | — | — | — | — | — | — |
-| Style and composition | — | — | — | — | — | — | — | — | — |
-| Fine-tuned | — | — | — | — | — | — | — | — | — |
-
-### Reference Image 2 – Minimal Product Still Life
-
-| Prompt stage | Subject (1–5) | Color (1–5) | Composition (1–5) | Lighting (1–5) | Texture (1–5) | Background (1–5) | Style (1–5) | Constraints (1–5) | Total / 40 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Basic | — | — | — | — | — | — | — | — | — |
-| Refined | — | — | — | — | — | — | — | — | — |
-| Style and composition | — | — | — | — | — | — | — | — | — |
-| Fine-tuned | — | — | — | — | — | — | — | — | — |
 
 ### Prompt Iteration Log
 
@@ -255,24 +235,6 @@ The following tables are ready to record the actual generated images. Scores and
 | 3 | Inspect style, depth, textures and unwanted elements | Add style guidance and explicit exclusions | Improve visual consistency |
 | 4 | Compare the final output against the reference and note remaining differences | Make only targeted corrections if another iteration is needed | Avoid unnecessary prompt changes |
 
-## Image Documentation Checklist
-
-For each reference scenario, preserve the following files:
-
-| File | Description |
-|---|---|
-| `reference_1.png` | Original sunset landscape reference image |
-| `reference_1_basic.png` | Output from the basic prompt |
-| `reference_1_refined.png` | Output from the refined prompt |
-| `reference_1_style.png` | Output from the style and composition prompt |
-| `reference_1_final.png` | Output from the fine-tuned prompt |
-| `reference_2.png` | Original product still-life reference image |
-| `reference_2_basic.png` | Output from the basic prompt |
-| `reference_2_refined.png` | Output from the refined prompt |
-| `reference_2_style.png` | Output from the style and composition prompt |
-| `reference_2_final.png` | Output from the fine-tuned prompt |
-
-Use the actual filenames if a different naming convention is preferred. Add the images to the repository or include them in the experiment submission so that the visual comparison can be reviewed.
 
 ## Algorithm
 
@@ -289,6 +251,83 @@ Use the actual filenames if a different naming convention is preferred. Add the 
 11. Identify which prompt stage produced the closest match.
 12. Save all images, prompts and comparison notes.
 13. Stop.
+
+## Example 1:
+# IMAGE REPRODUCTION
+
+# REFERENCE IMAGE
+
+<img width="1024" height="1024" alt="499164807-6f412475-1738-4d30-9a7d-42b7c2c9e680" src="https://github.com/user-attachments/assets/74c478a6-6c61-471b-8250-6ce119de5c58" />
+
+ Observations
+- **Main Subject:** Mountain landscape  
+- **Lighting:** Sunset glow  
+- **Colors:** Orange, purple, and golden hues  
+- **Mood:** Calm and peaceful  
+- **Style:** Realistic digital art
+
+Prompt Development
+
+**Basic Prompt:**  
+> "A mountain range during sunset."
+
+**Refined Prompt:**  
+> "A scenic mountain range at sunset with purple skies, orange glow, and calm water below."
+
+**Final Prompt:**  
+> "A detailed digital painting of a mountain range at sunset, golden sunlight reflecting on peaks, soft purple clouds, and a serene lake in the foreground."
+
+---
+
+### 🧾 Comparison Table
+
+| Feature | Original Image | Generated Image | Remarks |
+|----------|----------------|-----------------|----------|
+| **Colors** | Warm orange & purple | Nearly identical | ✅ Matched well |
+| **Lighting** | Natural sunlight | Slightly brighter | ⚙️ Can reduce brightness |
+| **Texture** | Smooth & painted | Similar digital finish | ✅ Accurate |
+| **Composition** | Balanced mountains | Almost identical | ✅ Well-aligned |
+
+
+## Example 2: Image Reproduction
+###  Reference Image 2
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ca67ff42-ecc3-4cfb-bf9a-0c6e1937cf2a" />
+
+
+### Observations
+
+- **Main Subject:** A vibrant turquoise river flowing through a mountain valley.
+- **Lighting:** Warm, golden hour sunlight hitting the distant snow-capped peaks.
+- **Colors:** Dominant tones of turquoise blue, deep forest green, and stone grey.
+- **Mood:** Majestic, powerful, and serene.
+- **Style:** Realistic landscape photography.
+
+###  Prompt Development
+
+**Basic Prompt:**  
+> "A neon city street at night."
+
+**Refined Prompt:**  
+> "A futuristic city street at night with glowing neon lights and wet pavement."
+
+**Final Prompt:**  
+> "A cyberpunk-style city street at night glowing with pink, blue, and purple neon lights, wet asphalt reflecting the light, futuristic buildings, and people walking under holographic signs."
+
+---
+
+###  Comparison Table
+
+| Feature | Original Image | Generated Image | Remarks |
+|----------|----------------|-----------------|----------|
+| **Colors** | Strong neon tones | Perfectly matched | ✅ Excellent |
+| **Lighting** | Bright reflections | Slightly diffused | ⚙️ Needs sharper glow |
+| **Mood** | Futuristic vibe | Well captured | ✅ Good match |
+| **Composition** | Centered street | Similar alignment | ✅ Accurate |
+
+** Result:**  
+The generated image captured the neon ambiance and structure effectively, closely resembling the original cyberpunk style.
+
+---
 
 ## Expected Analysis
 
